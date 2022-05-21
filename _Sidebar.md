@@ -4,7 +4,7 @@
   * RV901T
 * Installation
   * Firmware
-  * Driver
+  * [Driver](./Driver)
 * [Modules](./Modules)
   * [Watchdog](./Watchdog)
   * [Wallclock](./Wallclock)
