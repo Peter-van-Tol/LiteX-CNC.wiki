@@ -1,10 +1,4 @@
 * [Welcome to LiteX-CNC](./)
-* Supported boards
-  * Colorlight 5A-75X
-  * RV901T
-* Installation
-  * Firmware
-  * [Driver](./Driver)
 * [Modules](./Modules)
   * [Watchdog](./Watchdog)
   * [Wallclock](./Wallclock)
@@ -12,4 +6,9 @@
   * [PDM/PWM](./PWM-PDM)
   * [Stepgen](./Stepgen)
   * [Encoders](./Encoders)
+* Supported boards (Firmware)
+  * Colorlight 5A-75X
+  * RV901T
 * Integration with LinuxCNC
+  * Installing driver (./Driver)
+  * Usage
