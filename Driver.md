@@ -16,7 +16,7 @@ sudop cp <path/of/modified/version/halcompile.py> </whereis/path/halcompile>
 
 > **NOTE**: When the file `halcompile` cannot be found, make sure you have `linuxcnc-dev` installed, i.e. `sudo apt-get install linuxcnc-dev`.
 
-# Installing the driver
+## Installing the driver
 
 When above pre-requisites are met, the LiteX-CNC can be build and installed using the modified `halcompile`:
 ```bash
