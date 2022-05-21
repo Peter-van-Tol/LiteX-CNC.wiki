@@ -5,11 +5,11 @@
 * Installation
   * Firmware
   * Driver
-* Modules
-  * Watchdog
-  * Wallclock
-  * GPIO
-  * PDM/PWM
-  * Stepgen
-  * Encoders
+* [Modules](../Modules)
+  * [Watchdog](../Watchdog)
+  * [Wallclock](../Wallclock)
+  * [GPIO](../GPIO)
+  * [PDM/PWM](../PEM-PDM)
+  * [Stepgen](../Stepgen)
+  * [Encoders](../Encoders)
 * Integration with LinuxCNC
