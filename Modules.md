@@ -1,5 +1,3 @@
-# Modules
-
 This section discusses the all available modules of LiteX-CNC. At this moment the following modules are supported:
 * Watchdog;
 * Wallclock;
