@@ -9,7 +9,7 @@
   * [Watchdog](./Watchdog)
   * [Wallclock](./Wallclock)
   * [GPIO](./GPIO)
-  * [PDM/PWM](./PEM-PDM)
+  * [PDM/PWM](./PWM-PDM)
   * [Stepgen](./Stepgen)
   * [Encoders](./Encoders)
 * Integration with LinuxCNC
