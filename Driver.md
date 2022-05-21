@@ -11,7 +11,7 @@ sudo apt install libjson-c-dev
 Next, locate the `halcompile` script and replace it with the modified version. The modified version of halcompile can be found in the root of this repository.
 ```bash
 whereis halcompile
-sudop cp <path/of/modified/version/halcompile.py> </whereis/path/halcompile>
+sudo cp <path/of/modified/version/halcompile.py> </whereis/path/halcompile>
 ```
 
 > **NOTE**: When the file `halcompile` cannot be found, make sure you have `linuxcnc-dev` installed, i.e. `sudo apt-get install linuxcnc-dev`.
